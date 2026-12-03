@@ -1,18 +1,23 @@
 <p align="center">
-  <img src="profile-banner-v2.svg" alt="Samama Aziz — Full-stack software engineer building AI, web, and mobile products" width="100%">
+  <img src="https://raw.githubusercontent.com/Samama-Aziz/Samama-Aziz/main/profile-banner-v2.svg" alt="Samama Aziz — Full-stack software engineer building AI, web, and mobile products" width="100%">
 </p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samama-aziz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/Samama-Aziz"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"></a>
 </p>
 
+
 <p align="center"><strong>Full-stack software engineer · AI workflows · Web and mobile products</strong></p>
 <p align="center">I turn real product needs into useful software, from responsive interfaces and APIs to mobile experiences and AI-powered workflows.</p>
 
+
 ---
 
+
 ### What I build
+
 
 <p>
   <img src="https://img.shields.io/badge/Frontend-React%20%7C%20TypeScript%20%7C%20JavaScript-2563EB?style=flat-square" alt="Frontend: React, TypeScript, JavaScript">
@@ -21,7 +26,9 @@
   <img src="https://img.shields.io/badge/AI-Meeting%20tools%20%7C%20product%20workflows-DB2777?style=flat-square" alt="AI products and workflows">
 </p>
 
+
 ### Selected work
+
 
 <table>
   <tr>
@@ -57,9 +64,12 @@
   </tr>
 </table>
 
+
 ### On the roadmap
 
+
 📚 **Language-learning app** — a planned Duolingo-inspired learning experience built with FlutterFlow and Flutter.
+
 
 <details>
   <summary><strong>Earlier academic projects</strong></summary>
@@ -70,14 +80,9 @@
   </ul>
 </details>
 
+
 ### Experience & education
 
+
 **Freelance Software Engineer** · Self-employed · Sep 2022–Present  
-**Flutter Mobile Applications Development Intern** · Sovanza · Jul–Sep 2024  
-**BS Computer Science** · FAST National University of Computer and Emerging Sciences · 2025
-
----
-
-<p align="center"><strong>Open to remote software engineering opportunities</strong><br>
-  <a href="https://www.linkedin.com/in/samama-aziz/">Let’s connect on LinkedIn</a>
-</p>
+**Flutter Mobile Applications Development Intern** · Sovanza · Jul–Sep 2024
