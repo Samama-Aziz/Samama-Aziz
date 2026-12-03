@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.svg" alt="Samama Aziz — Full-stack software engineer building AI, web, and mobile products" width="100%">
+  <img src="profile-banner-v2.svg" alt="Samama Aziz — Full-stack software engineer building AI, web, and mobile products" width="100%">
 </p>
 
 <p align="center">
